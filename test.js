@@ -17,3 +17,4 @@ try {
 }
 
 console.log('All tests passed');
+console.log("for a testing")
