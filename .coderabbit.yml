@@ -1,0 +1,27 @@
+review_instructions:
+  global: |
+    - Always prefer async/await over callbacks.
+    - Do not allow `console.log` statements in production code.
+    - Ensure function names are descriptive and self-explanatory.
+    - Code must handle errors gracefully (no empty catch blocks).
+    - Follow consistent formatting and indentation (2 spaces).
+
+  paths:
+    "utils.js":
+      - Functions in utils.js must have a comment describing their purpose.
+      - Ensure discount calculation follows business logic (VIP = 15%, NEW = fixed 20).
+
+rule_packages:
+  - essential-security-rules
+  - essential-performance-rules
+  - essential-style-rules
+
+# You can also add custom AST-grep rules
+ast_grep:
+  rules:
+    - id: no-console-log
+      message: "Avoid using console.log in production code"
+      severity: error
+      language: javascript
+      rule:
+        pattern: console.log($$$)
