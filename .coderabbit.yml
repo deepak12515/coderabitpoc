@@ -10,6 +10,11 @@ review_instructions:
     "utils.js":
       - Functions in utils.js must have a comment describing their purpose.
       - Ensure discount calculation follows business logic (VIP = 15%, NEW = fixed 20).
+      "test.js":
+      - Allow `console.log` statements (useful for debugging in tests).
+      - Ensure each test has at least one meaningful assertion.
+      - Use clear test names (e.g., "should calculate VIP discount correctly").
+      - Encourage use of `describe` / `it` blocks for grouping tests.
 
 rule_packages:
   - essential-security-rules
